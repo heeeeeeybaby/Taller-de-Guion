@@ -105,6 +105,7 @@
   .reminders li { background:#fff; border-left:5px solid var(--cyan); border-radius:12px; padding:14px 18px; font-size:17px; }
   .reminders li b { color:var(--dark); }
   .sub { max-width:1000px; margin:48px auto 20px; }
+  .tools-head + .sub { margin-top:0; }
   .sub h3 { margin:0 0 6px; color:var(--dark); font-size:22px; }
   .sub p { margin:0; font-size:17px; }
   .table-wrap { max-width:1000px; margin:20px auto 0; overflow-x:auto; }
@@ -113,7 +114,7 @@
   th { background:var(--dark); color:#fff; }
   .note { max-width:1000px; margin:20px auto 0; font-size:15px; }
   .t-drive { background:#1fa463; } .t-docs { background:#4285f4; } .t-sheets { background:#0f9d58; }
-  .t-notebooklm { background:#3c4043; } .t-perplexity { background:#20808d; } .t-gamma { background:#6f3ff5; } .t-capcut { background:#111; } .t-make { background:#6d00cc; }
+  .t-notebooklm { background:#3c4043; } .t-perplexity { background:#20808d; } .t-gamma { background:#6f3ff5; } .t-deepseek { background:#4d6bfe; }
   .t-notion { background:#000; } .t-canva { background:#7d2ae8; } .t-gmail { background:#ea4335; }
   .ia-grid-2 { grid-template-columns:repeat(2,1fr); max-width:600px; margin:0 auto; }
   .stack { max-width:1000px; margin:0 auto; display:grid; gap:24px; }
@@ -207,43 +208,42 @@
   <div class="tools-inner">
     <div class="tools-head">
       <h2>Herramientas <span>adicionales</span></h2>
-      <p>Otras herramientas con IA que te pueden servir en tu negocio. Haz clic para abrirlas en una pestaña nueva.</p>
+      <p>Haz clic para abrirlas en una pestaña nueva.</p>
     </div>
+    <div class="sub"><h3>Otros chats IA</h3><p>Funcionan igual que ChatGPT, Gemini o Claude: les escribes un prompt y te responden.</p></div>
     <div class="tools-grid">
       <article class="tool">
-        <div class="tool-top"><span class="tool-logo t-notebooklm">N</span><div><h3 class="tool-name">NotebookLM</h3><span class="tool-tag">Investigar</span></div></div>
-        <p>Sube tus documentos, PDFs o links y hazle preguntas: responde solo con lo que hay en tus fuentes. También crea resúmenes en audio.</p>
-        <a class="tool-open" href="https://notebooklm.google.com" target="_blank" rel="noopener">Ir a usarla ↗</a>
+        <div class="tool-top"><span class="tool-logo t-deepseek">D</span><div><h3 class="tool-name">DeepSeek</h3><span class="tool-tag">Chat IA</span></div></div>
+        <p>Chat gratuito, bueno para razonar paso a paso, resolver problemas y redactar.</p>
+        <a class="tool-open" href="https://chat.deepseek.com" target="_blank" rel="noopener">Ir a usarla ↗</a>
       </article>
       <article class="tool">
-        <div class="tool-top"><span class="tool-logo t-notion">N</span><div><h3 class="tool-name">Notion</h3><span class="tool-tag">Organización</span></div></div>
-        <p>Ordena tareas, notas, clientes y procesos en un solo lugar. Tiene IA integrada y se conecta con ChatGPT y Claude.</p>
-        <a class="tool-open" href="https://www.notion.so" target="_blank" rel="noopener">Ir a usarla ↗</a>
-      </article>
-      <article class="tool">
-        <div class="tool-top"><span class="tool-logo t-canva">C</span><div><h3 class="tool-name">Canva</h3><span class="tool-tag">Diseño</span></div></div>
-        <p>Crea publicaciones, presentaciones y videos con plantillas. Sus herramientas de IA generan imágenes y textos.</p>
-        <a class="tool-open" href="https://www.canva.com" target="_blank" rel="noopener">Ir a usarla ↗</a>
-      </article>
-      <article class="tool">
-        <div class="tool-top"><span class="tool-logo t-perplexity">P</span><div><h3 class="tool-name">Perplexity</h3><span class="tool-tag">Búsqueda</span></div></div>
+        <div class="tool-top"><span class="tool-logo t-perplexity">P</span><div><h3 class="tool-name">Perplexity</h3><span class="tool-tag">Chat IA · Búsqueda</span></div></div>
         <p>Busca en internet y te responde citando de dónde sacó cada dato. Ideal para temas actuales.</p>
         <a class="tool-open" href="https://www.perplexity.ai" target="_blank" rel="noopener">Ir a usarla ↗</a>
       </article>
       <article class="tool">
+        <div class="tool-top"><span class="tool-logo t-notebooklm">N</span><div><h3 class="tool-name">NotebookLM</h3><span class="tool-tag">Chat IA · Tus documentos</span></div></div>
+        <p>Sube tus documentos, PDFs o links y hazle preguntas: responde solo con lo que hay en tus fuentes. También crea resúmenes en audio.</p>
+        <a class="tool-open" href="https://notebooklm.google.com" target="_blank" rel="noopener">Ir a usarla ↗</a>
+      </article>
+    </div>
+    <div class="sub"><h3>Herramientas que se conectan con tu IA</h3><p>Apps donde trabajas que puedes conectar a tu chat IA, para que lea o cree contenido en ellas sin copiar y pegar.</p></div>
+    <div class="tools-grid">
+      <article class="tool">
+        <div class="tool-top"><span class="tool-logo t-notion">N</span><div><h3 class="tool-name">Notion</h3><span class="tool-tag">Organización</span></div></div>
+        <p>Ordena tareas, notas, clientes y procesos en un solo lugar. Conéctala a ChatGPT o Claude y pídele “usa mi Notion”.</p>
+        <a class="tool-open" href="https://www.notion.so" target="_blank" rel="noopener">Ir a usarla ↗</a>
+      </article>
+      <article class="tool">
+        <div class="tool-top"><span class="tool-logo t-canva">C</span><div><h3 class="tool-name">Canva</h3><span class="tool-tag">Diseño</span></div></div>
+        <p>Crea publicaciones, presentaciones y videos con plantillas. Conectada a tu chat IA, le puedes pedir “crea en Canva”.</p>
+        <a class="tool-open" href="https://www.canva.com" target="_blank" rel="noopener">Ir a usarla ↗</a>
+      </article>
+      <article class="tool">
         <div class="tool-top"><span class="tool-logo t-gamma">G</span><div><h3 class="tool-name">Gamma</h3><span class="tool-tag">Presentaciones</span></div></div>
-        <p>Arma presentaciones, documentos o una página web a partir de un texto o un prompt.</p>
+        <p>Arma presentaciones, documentos o una página web a partir de un texto. También se puede conectar a tu chat IA.</p>
         <a class="tool-open" href="https://gamma.app" target="_blank" rel="noopener">Ir a usarla ↗</a>
-      </article>
-      <article class="tool">
-        <div class="tool-top"><span class="tool-logo t-capcut">C</span><div><h3 class="tool-name">CapCut</h3><span class="tool-tag">Video</span></div></div>
-        <p>Edita videos para redes con subtítulos automáticos, plantillas y efectos.</p>
-        <a class="tool-open" href="https://www.capcut.com" target="_blank" rel="noopener">Ir a usarla ↗</a>
-      </article>
-      <article class="tool">
-        <div class="tool-top"><span class="tool-logo t-make">M</span><div><h3 class="tool-name">Make</h3><span class="tool-tag">Automatización</span></div></div>
-        <p>Conecta tus apps para que las tareas repetitivas se hagan solas, por ejemplo guardar cada formulario nuevo en tu planilla.</p>
-        <a class="tool-open" href="https://www.make.com" target="_blank" rel="noopener">Ir a usarla ↗</a>
       </article>
     </div>
   </div>
