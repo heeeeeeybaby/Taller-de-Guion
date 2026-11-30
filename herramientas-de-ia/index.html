@@ -114,6 +114,7 @@
   .note { max-width:1000px; margin:20px auto 0; font-size:15px; }
   .t-drive { background:#1fa463; } .t-docs { background:#4285f4; } .t-sheets { background:#0f9d58; }
   .t-notion { background:#000; } .t-canva { background:#7d2ae8; } .t-gmail { background:#ea4335; }
+  .ia-grid-2 { grid-template-columns:repeat(2,1fr); max-width:600px; margin:0 auto; }
   .stack { max-width:1000px; margin:0 auto; display:grid; gap:24px; }
 </style>
 </head>
@@ -151,10 +152,7 @@
 </section>
 
 <nav>
-  <a href="#recuerda">Antes de usarla</a>
-  <a href="#metodo">Método CRTF</a>
-  <a href="#arma-tu-prompt">Arma tu prompt</a>
-  <a href="#trucos">Trucos</a>
+  <a href="#arma-tu-prompt">Método CRTF</a>
   <a href="#informacion">Dale información</a>
   <a href="#conectores">Conectores</a>
   <a href="#mi-ruta">Mi ruta con IA</a>
@@ -162,106 +160,47 @@
   <a href="#presentacion">Presentación</a>
 </nav>
 
-<section id="recuerda">
-  <div class="center-head">
-    <h2>Antes de usarla: <span>lo que no es la IA</span></h2>
-    <p>La IA no piensa ni entiende como tú: predice la respuesta más probable según lo que le escribes. Por eso:</p>
-  </div>
-  <ul class="reminders">
-    <li><b>Combina herramientas.</b> Ninguna lo hace todo: una redacta, otra diseña, otra ordena datos.</li>
-    <li><b>Sé claro.</b> Con un pedido vago obtienes una respuesta genérica. Con un pedido claro, una útil.</li>
-    <li><b>Dale contexto.</b> No conoce tu negocio y cada chat nuevo parte de cero. Mientras más le cuentas, menos inventa.</li>
-    <li><b>Revisa siempre.</b> Puede inventar datos con total seguridad (alucinación). Confirma cifras, precios, nombres y fechas antes de publicar o enviar.</li>
-    <li><b>Para temas actuales, pídele que busque en internet</b> y que te diga de dónde sacó el dato. Precios, plazos y normas, confírmalos en la página oficial.</li>
-  </ul>
-</section>
-
-<section id="metodo">
-  <div class="center-head">
-    <h2>El método <span>CRTF</span></h2>
-    <p>Rol, Contexto, Tarea y Formato. Con estas cuatro piezas, la IA entiende qué necesitas.</p>
-  </div>
-  <div class="grid4">
-    <div class="box"><span class="badge">R</span><span class="kicker">Quién es</span><h3>Rol</h3><p>Dile qué papel debe cumplir.</p><p class="eg">“Actúa como encargada de atención al cliente de mi tienda.”</p></div>
-    <div class="box"><span class="badge">C</span><span class="kicker">Qué pasa</span><h3>Contexto</h3><p>Tu negocio, tu cliente y la situación.</p><p class="eg">“Vendo velas artesanales y una clienta pide descuento.”</p></div>
-    <div class="box"><span class="badge">T</span><span class="kicker">Qué hacer</span><h3>Tarea</h3><p>Lo que necesitas, con un verbo claro.</p><p class="eg">“Redacta una respuesta amable.”</p></div>
-    <div class="box"><span class="badge">F</span><span class="kicker">Cómo entregarlo</span><h3>Formato</h3><p>Largo, tono y forma.</p><p class="eg">“Mensaje de WhatsApp, cercano, máximo 4 líneas.”</p></div>
-  </div>
-  <div class="compare">
-    <div class="bad">
-      <b>✗ Prompt mal redactado = respuesta genérica</b>
-      <p>“Respóndele a un cliente que pide descuento.”</p>
-      <p>Parece claro, pero la IA no sabe quién eres, qué vendes, si puedes dar descuento ni cómo quieres que suene.</p>
-    </div>
-    <div class="good">
-      <div class="bar"><b>✓ Buen prompt = respuesta adaptada a tu negocio</b><button class="copy sm" data-target="p-lumbre">Copiar</button></div>
-<pre id="p-lumbre">Actúa como la encargada de atención al cliente de Lumbre, una marca de velas artesanales.
-
-Una clienta pide descuento por WhatsApp en el pack de velas ($24.990). No hacemos descuentos, pero el envío es gratis sobre $40.000: con 2 packs ($49.980) no paga envío.
-
-Redacta una respuesta amable que no ofrezca descuento y la invite a aprovechar el envío gratis.
-
-Formato: mensaje de WhatsApp, tono cercano, máximo 4 líneas y un solo emoji.</pre>
-    </div>
-  </div>
-</section>
-
 <section id="arma-tu-prompt">
   <div class="center-head">
-    <h2>Tu turno: <span>arma el prompt de tu negocio</span></h2>
-    <p>Completa cada parte con tus datos. El prompt se arma solo a la derecha: cópialo y pégalo en tu chat IA.</p>
+    <h2>Método CRTF: <span>arma el prompt de tu negocio</span></h2>
+    <p>Contexto, Rol, Tarea y Formato. Completa cada parte con tus datos y el prompt se arma solo: cópialo y pégalo en tu chat IA.</p>
   </div>
   <div class="builder">
     <form id="builder" onsubmit="return false">
-      <label for="b-rol">Rol <span>· quién debe ser la IA</span></label>
-      <input type="text" id="b-rol" placeholder="community manager de mi tienda de poleras">
       <label for="b-ctx">Contexto <span>· qué vendes y qué está pasando</span></label>
       <textarea id="b-ctx" placeholder="Tengo una tienda de poleras estampadas a pedido y voy a lanzar una colección nueva de 5 diseños."></textarea>
+      <label for="b-rol">Rol <span>· quién debe ser la IA</span></label>
+      <input type="text" id="b-rol" placeholder="community manager de mi tienda de poleras">
       <label for="b-tarea">Tarea <span>· lo que necesitas, con un verbo claro</span></label>
       <textarea id="b-tarea" placeholder="Escribe el texto para la publicación de lanzamiento en Instagram."></textarea>
       <label for="b-formato">Formato <span>· largo, tono y forma</span></label>
       <input type="text" id="b-formato" placeholder="post de Instagram, tono cercano, máximo 6 líneas y 3 hashtags">
-      <label class="check"><input type="checkbox" id="b-preg" checked> Agregar: “Antes de responder, hazme las preguntas que necesites.”</label>
     </form>
     <div class="card">
       <div class="bar"><b>Tu prompt</b><button class="copy" data-target="p-builder">Copiar prompt</button></div>
 <pre id="p-builder"></pre>
     </div>
   </div>
-  <div class="sub"><h3>¿Prefieres la plantilla?</h3><p>Copia, reemplaza los ___ y únelo en un solo mensaje.</p></div>
-  <div class="card" style="max-width:1000px;margin:0 auto">
-    <div class="bar"><b>Plantilla CRTF</b><button class="copy" data-target="p-plantilla">Copiar prompt</button></div>
-<pre id="p-plantilla" class="short">Actúa como ___ de mi negocio.
-
-Tengo un negocio de ___ y necesito ___.
-
-Escribe / crea / resume ___.
-
-Entrégalo en formato ___, con tono ___ y máximo ___ líneas.
-
-Antes de responder, hazme las preguntas que necesites.</pre>
-  </div>
-</section>
-
-<section id="trucos">
-  <div class="center-head">
-    <h2>Trucos para <span>mejores respuestas</span></h2>
-    <p>Súmalos a cualquier prompt.</p>
-  </div>
-  <div class="grid3">
-    <div class="box"><span class="kicker">Amplía el contexto</span><h3>Pídele que te pregunte</h3><p>Termina tu prompt con esta frase:</p><p class="phrase" id="t1">Antes de responder, hazme las preguntas que necesites.</p><button class="copy sm" data-target="t1">Copiar</button></div>
-    <div class="box"><span class="kicker">Muéstrale</span><h3>Dale un ejemplo</h3><p>Pega un texto tuyo que te guste y pídele que siga ese estilo.</p><p class="phrase" id="t2">Escribe siguiendo el estilo de este texto mío: [pega tu texto]</p><button class="copy sm" data-target="t2">Copiar</button></div>
-    <div class="box"><span class="kicker">Pon límites</span><h3>Dile lo que NO quieres</h3><p>Sin emojis, sin tecnicismos, sin prometer plazos.</p><p class="phrase" id="t3">No uses emojis, no uses tecnicismos y no prometas plazos de entrega.</p><button class="copy sm" data-target="t3">Copiar</button></div>
-    <div class="box"><span class="kicker">Itera</span><h3>Pide versiones y ajusta</h3><p>Pide 3 opciones, elige una y pide cambios sobre esa. No partas de cero.</p><p class="phrase" id="t4">Dame 3 opciones distintas. Después te digo cuál ajustar.</p><button class="copy sm" data-target="t4">Copiar</button></div>
-    <div class="box"><span class="kicker">Verifica</span><h3>Pregúntale qué revisar</h3><p>Antes de enviar o publicar, pídele que marque lo dudoso.</p><p class="phrase" id="t5">¿Qué datos de esta respuesta debería confirmar antes de enviarla?</p><button class="copy sm" data-target="t5">Copiar</button></div>
-    <div class="box"><span class="kicker">Reutiliza</span><h3>Guarda lo que funciona</h3><p>Anota tus mejores prompts en una nota o planilla para usarlos otra vez.</p><a class="tool-open" href="https://sheets.new" target="_blank" rel="noopener">Crear planilla de prompts ↗</a></div>
-  </div>
 </section>
 
 <section id="informacion">
   <div class="center-head">
     <h2>Dale información <span>a tu IA</span></h2>
-    <p>Cada chat nuevo parte de cero: terminas explicando lo mismo una y otra vez. La solución es ordenar tu información una vez, en dos tipos de archivo.</p>
+    <p>Cada chat nuevo parte de cero: terminas explicando lo mismo una y otra vez. La solución es ordenar tu información una vez, en dos tipos de archivo guardados en tu Google Drive.</p>
+  </div>
+  <div class="ia-grid ia-grid-2">
+    <a class="ia" href="https://docs.google.com" target="_blank" rel="noopener">
+      <span class="ia-logo t-docs"><span class="ia-letter">D</span></span>
+      <span class="ia-name">Google Docs</span>
+      <span class="ia-desc">Para tu Documento de Información.</span>
+      <span class="ia-open">Abrir ↗</span>
+    </a>
+    <a class="ia" href="https://sheets.google.com" target="_blank" rel="noopener">
+      <span class="ia-logo t-sheets"><span class="ia-letter">S</span></span>
+      <span class="ia-name">Google Sheets</span>
+      <span class="ia-desc">Para tu Base de Datos.</span>
+      <span class="ia-open">Abrir ↗</span>
+    </a>
   </div>
 
   <div class="sub"><h3>1 · Documento de Información</h3><p>Un texto con lo clave de tu negocio: quién eres, a quién le vendes, qué ofreces, cómo hablas y tus reglas. Ejemplo: <b>Tinta Sur</b> vende poleras estampadas a pedido con diseños de ilustradores chilenos, a personas que buscan ropa con diseño de autor, por Instagram y tienda online, con un tono cercano y creativo.</p></div>
@@ -273,7 +212,6 @@ Antes de responder, hazme las preguntas que necesites.</pre>
     <div class="box"><span class="kicker">Límites</span><h3>5 · Mis reglas</h3><p>Lo que nunca debe decir, prometer u ofrecer.</p></div>
     <div class="box"><span class="kicker">Dudas típicas</span><h3>6 · Preguntas frecuentes</h3><p>Lo que más te preguntan y cómo respondes.</p></div>
     <div class="box"><span class="kicker">Qué esperas</span><h3>7 · Su trabajo</h3><p>Responder consultas, redactar publicaciones o armar cotizaciones.</p></div>
-    <div class="box"><span class="kicker">Dónde guardarlo</span><h3>Google Docs</h3><p>Pega ahí el resultado del prompt.</p><a class="tool-open" href="https://docs.new" target="_blank" rel="noopener">Crear documento ↗</a></div>
   </div>
   <div class="card" style="max-width:1000px;margin:24px auto 0">
     <div class="bar"><b>Prompt · Arma tu Documento de Información</b><button class="copy" data-target="p-doc">Copiar prompt</button></div>
@@ -305,7 +243,7 @@ Al terminar, entrégame el documento completo, con un título por sección, list
       </tbody>
     </table>
   </div>
-  <p class="note">Ejemplo ilustrativo: así podría verse la planilla de pedidos de Tinta Sur. <a href="https://sheets.new" target="_blank" rel="noopener">Crear una planilla nueva ↗</a></p>
+  <p class="note">Ejemplo ilustrativo: así podría verse la planilla de pedidos de Tinta Sur.</p>
   <div class="card" style="max-width:1000px;margin:24px auto 0">
     <div class="bar"><b>Prompt · Diseña tu Base de Datos</b><button class="copy" data-target="p-bd">Copiar prompt</button></div>
 <pre id="p-bd" class="short">Actúa como experto en organizar datos para pequeños negocios. Quiero armar una base de datos en Google Sheets.
@@ -465,15 +403,14 @@ Usa un lenguaje simple, sin tecnicismos.</pre>
     var val = function (id, empty) { var v = f(id).value.trim().replace(/\.$/, ''); return v || empty; };
     function build() {
       var lines = [
-        'Actúa como ' + val('b-rol', '___ de mi negocio') + '.',
         val('b-ctx', 'Tengo un negocio de ___ y necesito ___') + '.',
+        'Actúa como ' + val('b-rol', '___ de mi negocio') + '.',
         val('b-tarea', 'Escribe / crea / resume ___') + '.',
         'Formato: ' + val('b-formato', '___, con tono ___ y máximo ___ líneas') + '.'
       ];
-      if (f('b-preg').checked) lines.push('Antes de responder, hazme las preguntas que necesites.');
       f('p-builder').textContent = lines.join('\n\n');
     }
-    ['b-rol', 'b-ctx', 'b-tarea', 'b-formato', 'b-preg'].forEach(function (id) {
+    ['b-ctx', 'b-rol', 'b-tarea', 'b-formato'].forEach(function (id) {
       f(id).addEventListener('input', build); f(id).addEventListener('change', build);
     });
     build();
