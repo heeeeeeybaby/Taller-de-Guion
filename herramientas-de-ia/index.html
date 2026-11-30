@@ -113,6 +113,7 @@
   th { background:var(--dark); color:#fff; }
   .note { max-width:1000px; margin:20px auto 0; font-size:15px; }
   .t-drive { background:#1fa463; } .t-docs { background:#4285f4; } .t-sheets { background:#0f9d58; }
+  .t-notebooklm { background:#3c4043; } .t-perplexity { background:#20808d; } .t-gamma { background:#6f3ff5; } .t-capcut { background:#111; } .t-make { background:#6d00cc; }
   .t-notion { background:#000; } .t-canva { background:#7d2ae8; } .t-gmail { background:#ea4335; }
   .ia-grid-2 { grid-template-columns:repeat(2,1fr); max-width:600px; margin:0 auto; }
   .stack { max-width:1000px; margin:0 auto; display:grid; gap:24px; }
@@ -154,9 +155,7 @@
 <nav>
   <a href="#arma-tu-prompt">Método CRTF</a>
   <a href="#informacion">Dale información</a>
-  <a href="#conectores">Conectores</a>
-  <a href="#mi-ruta">Mi ruta con IA</a>
-  <a href="#conceptos">Conceptos</a>
+  <a href="#herramientas">Herramientas</a>
   <a href="#presentacion">Presentación</a>
 </nav>
 
@@ -186,7 +185,7 @@
 <section id="informacion">
   <div class="center-head">
     <h2>Dale información <span>a tu IA</span></h2>
-    <p>Cada chat nuevo parte de cero: terminas explicando lo mismo una y otra vez. La solución es ordenar tu información una vez, en dos tipos de archivo guardados en tu Google Drive.</p>
+    <p>Cada chat nuevo parte de cero: terminas explicando lo mismo una y otra vez. La solución es ordenar tu información una vez, en dos tipos de archivo guardados en tu Google Drive: <b>documentos de información</b> (quién eres, qué vendes, cómo hablas y tus reglas) en Google Docs, y <b>bases de datos</b> (clientes, catálogo, inventario o pedidos) en Google Sheets.</p>
   </div>
   <div class="ia-grid ia-grid-2">
     <a class="ia" href="https://docs.google.com" target="_blank" rel="noopener">
@@ -202,163 +201,51 @@
       <span class="ia-open">Abrir ↗</span>
     </a>
   </div>
-
-  <div class="sub"><h3>1 · Documento de Información</h3><p>Un texto con lo clave de tu negocio: quién eres, a quién le vendes, qué ofreces, cómo hablas y tus reglas. Ejemplo: <b>Tinta Sur</b> vende poleras estampadas a pedido con diseños de ilustradores chilenos, a personas que buscan ropa con diseño de autor, por Instagram y tienda online, con un tono cercano y creativo.</p></div>
-  <div class="grid4">
-    <div class="box"><span class="kicker">Tu negocio</span><h3>1 · Quién soy</h3><p>Nombre, a qué te dedicas y qué te hace distinto.</p></div>
-    <div class="box"><span class="kicker">Tu cliente</span><h3>2 · A quién le vendo</h3><p>Quién es tu cliente ideal y qué busca.</p></div>
-    <div class="box"><span class="kicker">Productos</span><h3>3 · Qué ofrezco</h3><p>Productos, precios y condiciones de venta.</p></div>
-    <div class="box"><span class="kicker">Tu tono</span><h3>4 · Cómo hablo</h3><p>Cercano o formal, con o sin emojis, tus palabras.</p></div>
-    <div class="box"><span class="kicker">Límites</span><h3>5 · Mis reglas</h3><p>Lo que nunca debe decir, prometer u ofrecer.</p></div>
-    <div class="box"><span class="kicker">Dudas típicas</span><h3>6 · Preguntas frecuentes</h3><p>Lo que más te preguntan y cómo respondes.</p></div>
-    <div class="box"><span class="kicker">Qué esperas</span><h3>7 · Su trabajo</h3><p>Responder consultas, redactar publicaciones o armar cotizaciones.</p></div>
-  </div>
-  <div class="card" style="max-width:1000px;margin:24px auto 0">
-    <div class="bar"><b>Prompt · Arma tu Documento de Información</b><button class="copy" data-target="p-doc">Copiar prompt</button></div>
-<pre id="p-doc">Actúa como consultor de marca para pequeños negocios. Quiero armar un Documento de Información de mi negocio para usarlo como contexto con cualquier IA.
-
-Entrevístame con UNA pregunta a la vez, siguiendo estas 7 secciones en orden:
-1. Quién soy: nombre, a qué me dedico y qué me hace distinto.
-2. A quién le vendo: mi cliente ideal y qué busca.
-3. Qué ofrezco: productos, precios y condiciones de venta.
-4. Cómo hablo: tono, uso de emojis y palabras que suelo usar.
-5. Mis reglas: lo que nunca se debe decir, prometer u ofrecer.
-6. Preguntas frecuentes: lo que más me preguntan y cómo respondo cada cosa.
-7. Su trabajo: las tareas que hará el asistente por mí (responder consultas, redactar publicaciones, armar cotizaciones).
-
-Reglas:
-- No inventes datos. Si no sé algo, déjalo marcado como [PENDIENTE].
-- Usa mis palabras y corrige solo la redacción.
-
-Al terminar, entrégame el documento completo, con un título por sección, listo para copiar en un Google Doc.</pre>
-  </div>
-
-  <div class="sub"><h3>2 · Base de Datos</h3><p>Una planilla con datos de un tema específico (clientes, catálogo, inventario, pedidos) que puedas leer, escribir y actualizar. Pasos: <b>define para qué</b> (vender, cotizar, hacer seguimiento) → <b>reúne lo que tienes</b> (cuadernos, chats, correos) → <b>elige las columnas</b> → <b>arma el archivo</b> en Google Sheets, con una fila por registro.</p></div>
-  <div class="table-wrap">
-    <table>
-      <thead><tr><th>Fecha</th><th>Cliente</th><th>Producto</th><th>Diseño</th><th>Talla</th><th>Monto</th><th>Estado</th></tr></thead>
-      <tbody>
-        <tr><td>03-11</td><td>Camila R.</td><td>Polera</td><td>Cóndor</td><td>M</td><td>$19.990</td><td>Enviado</td></tr>
-        <tr><td>05-11</td><td>Diego P.</td><td>Polera</td><td>Copihue</td><td>L</td><td>$19.990</td><td>En producción</td></tr>
-      </tbody>
-    </table>
-  </div>
-  <p class="note">Ejemplo ilustrativo: así podría verse la planilla de pedidos de Tinta Sur.</p>
-  <div class="card" style="max-width:1000px;margin:24px auto 0">
-    <div class="bar"><b>Prompt · Diseña tu Base de Datos</b><button class="copy" data-target="p-bd">Copiar prompt</button></div>
-<pre id="p-bd" class="short">Actúa como experto en organizar datos para pequeños negocios. Quiero armar una base de datos en Google Sheets.
-
-Mi negocio: ___
-Para qué la quiero: ___ (vender / cotizar / hacer seguimiento)
-Dónde está hoy esa información: ___ (cuadernos, chats de WhatsApp, correos, mi cabeza)
-
-1. Propón las columnas que necesito (máximo 8). Para cada una, explica en una línea para qué sirve y qué tipo de dato lleva (texto, número, fecha o lista de opciones).
-2. Entrégame una tabla de ejemplo con 3 filas, lista para pegar en Google Sheets.
-3. Dime qué columna debería actualizar cada vez que algo cambie.
-
-Antes de responder, hazme las preguntas que necesites.</pre>
-  </div>
 </section>
 
-<section id="conectores">
+<section id="herramientas">
   <div class="tools-inner">
     <div class="tools-head">
-      <h2>Conectores: <span>la IA trabajando con tus datos</span></h2>
-      <p>Un conector (o plugin) es el puente que deja que la IA lea o escriba en otra app. Lo activas una sola vez desde la configuración de tu chat IA: inicias sesión y das permiso. Desde ahí, solo lo nombras en tu prompt: “usa mi Notion”, “revisa mi lista de precios”, “crea en Canva”.</p>
+      <h2>Herramientas <span>adicionales</span></h2>
+      <p>Otras herramientas con IA que te pueden servir en tu negocio. Haz clic para abrirlas en una pestaña nueva.</p>
     </div>
     <div class="tools-grid">
       <article class="tool">
-        <div class="tool-top"><span class="tool-logo t-drive">D</span><div><h3 class="tool-name">Google Drive</h3><span class="tool-tag">Archivos</span></div></div>
-        <p>Guarda aquí tu Documento de Información y tus planillas. Es el lugar que conectas a la IA.</p>
-        <a class="tool-open" href="https://drive.google.com" target="_blank" rel="noopener">Ir a usarla ↗</a>
-      </article>
-      <article class="tool">
-        <div class="tool-top"><span class="tool-logo t-docs">D</span><div><h3 class="tool-name">Google Docs</h3><span class="tool-tag">Documentos</span></div></div>
-        <p>Para tu Documento de Información: quién eres, qué vendes, cómo hablas y tus reglas.</p>
-        <a class="tool-open" href="https://docs.google.com" target="_blank" rel="noopener">Ir a usarla ↗</a>
-      </article>
-      <article class="tool">
-        <div class="tool-top"><span class="tool-logo t-sheets">S</span><div><h3 class="tool-name">Google Sheets</h3><span class="tool-tag">Bases de datos</span></div></div>
-        <p>Para tus bases de datos: clientes, catálogo, inventario o pedidos. Una fila por registro.</p>
-        <a class="tool-open" href="https://sheets.google.com" target="_blank" rel="noopener">Ir a usarla ↗</a>
-      </article>
-      <article class="tool">
-        <div class="tool-top"><span class="tool-logo t-gmail">G</span><div><h3 class="tool-name">Gmail</h3><span class="tool-tag">Correo</span></div></div>
-        <p>Con Gemini o un conector, la IA puede resumir correos y ayudarte a responderlos.</p>
-        <a class="tool-open" href="https://mail.google.com" target="_blank" rel="noopener">Ir a usarla ↗</a>
+        <div class="tool-top"><span class="tool-logo t-notebooklm">N</span><div><h3 class="tool-name">NotebookLM</h3><span class="tool-tag">Investigar</span></div></div>
+        <p>Sube tus documentos, PDFs o links y hazle preguntas: responde solo con lo que hay en tus fuentes. También crea resúmenes en audio.</p>
+        <a class="tool-open" href="https://notebooklm.google.com" target="_blank" rel="noopener">Ir a usarla ↗</a>
       </article>
       <article class="tool">
         <div class="tool-top"><span class="tool-logo t-notion">N</span><div><h3 class="tool-name">Notion</h3><span class="tool-tag">Organización</span></div></div>
-        <p>Para ordenar tareas, notas y procesos. Se conecta con ChatGPT y Claude.</p>
+        <p>Ordena tareas, notas, clientes y procesos en un solo lugar. Tiene IA integrada y se conecta con ChatGPT y Claude.</p>
         <a class="tool-open" href="https://www.notion.so" target="_blank" rel="noopener">Ir a usarla ↗</a>
       </article>
       <article class="tool">
         <div class="tool-top"><span class="tool-logo t-canva">C</span><div><h3 class="tool-name">Canva</h3><span class="tool-tag">Diseño</span></div></div>
-        <p>Para crear piezas gráficas. Conectada a tu chat IA, puedes pedirle “crea en Canva”.</p>
+        <p>Crea publicaciones, presentaciones y videos con plantillas. Sus herramientas de IA generan imágenes y textos.</p>
         <a class="tool-open" href="https://www.canva.com" target="_blank" rel="noopener">Ir a usarla ↗</a>
       </article>
+      <article class="tool">
+        <div class="tool-top"><span class="tool-logo t-perplexity">P</span><div><h3 class="tool-name">Perplexity</h3><span class="tool-tag">Búsqueda</span></div></div>
+        <p>Busca en internet y te responde citando de dónde sacó cada dato. Ideal para temas actuales.</p>
+        <a class="tool-open" href="https://www.perplexity.ai" target="_blank" rel="noopener">Ir a usarla ↗</a>
+      </article>
+      <article class="tool">
+        <div class="tool-top"><span class="tool-logo t-gamma">G</span><div><h3 class="tool-name">Gamma</h3><span class="tool-tag">Presentaciones</span></div></div>
+        <p>Arma presentaciones, documentos o una página web a partir de un texto o un prompt.</p>
+        <a class="tool-open" href="https://gamma.app" target="_blank" rel="noopener">Ir a usarla ↗</a>
+      </article>
+      <article class="tool">
+        <div class="tool-top"><span class="tool-logo t-capcut">C</span><div><h3 class="tool-name">CapCut</h3><span class="tool-tag">Video</span></div></div>
+        <p>Edita videos para redes con subtítulos automáticos, plantillas y efectos.</p>
+        <a class="tool-open" href="https://www.capcut.com" target="_blank" rel="noopener">Ir a usarla ↗</a>
+      </article>
+      <article class="tool">
+        <div class="tool-top"><span class="tool-logo t-make">M</span><div><h3 class="tool-name">Make</h3><span class="tool-tag">Automatización</span></div></div>
+        <p>Conecta tus apps para que las tareas repetitivas se hagan solas, por ejemplo guardar cada formulario nuevo en tu planilla.</p>
+        <a class="tool-open" href="https://www.make.com" target="_blank" rel="noopener">Ir a usarla ↗</a>
+      </article>
     </div>
-    <div class="grid3" style="margin-top:28px">
-      <div class="box"><span class="kicker">ChatGPT</span><h3>Plugins</h3><p>Se activan una vez desde la configuración. Conecta con apps como Notion, Canva o Google Drive.</p></div>
-      <div class="box"><span class="kicker">Claude</span><h3>Conectores</h3><p>También se activan desde la configuración y conectan con Drive, Notion, Canva y más.</p></div>
-      <div class="box"><span class="kicker">Gemini</span><h3>Ambiente Google</h3><p>Más limitado, pero ya trabaja con Gmail, Drive, Docs y Sheets sin configurar casi nada.</p></div>
-    </div>
-    <div class="card" style="margin-top:24px">
-      <div class="bar"><b>Ejemplo · Prompt usando un conector</b><button class="copy" data-target="p-con">Copiar prompt</button></div>
-<pre id="p-con" class="short">Actúa como encargada de atención al cliente de mi tienda.
-
-Revisa mi lista de precios en Google Drive (archivo "Lista de precios") y mi Documento de Información.
-
-Una clienta pregunta por WhatsApp cuánto cuesta una polera talla M y cuánto demora el envío.
-
-Redacta la respuesta usando solo los datos de esos archivos. Si algún dato no está, dímelo en vez de inventarlo.
-
-Formato: mensaje de WhatsApp, tono cercano, máximo 4 líneas.</pre>
-    </div>
-  </div>
-</section>
-
-<section id="mi-ruta">
-  <div class="center-head">
-    <h2>Mi ruta con IA <span>para mi negocio</span></h2>
-    <p>Un paso a paso para cada vez que quieras optimizar un proceso con IA.</p>
-  </div>
-  <div class="grid4">
-    <div class="box"><span class="badge">1</span><h3>Definir el proceso</h3><p>Elige una tarea y pregúntate: ¿se repite cada semana? ¿la hago siempre igual? ¿me quita tiempo?</p></div>
-    <div class="box"><span class="badge">2</span><h3>Reunir la información</h3><p>Anota qué datos necesita esa tarea y dónde están hoy: chats, cuadernos o correos.</p></div>
-    <div class="box"><span class="badge">3</span><h3>Armar la base de datos</h3><p>Ordena esos datos en una planilla o documento: columnas claras y una fila por registro.</p></div>
-    <div class="box"><span class="badge">4</span><h3>Poner en marcha el flujo</h3><p>Conecta tu base a la IA, define qué hará en cada paso y revisa el resultado antes de usarlo.</p></div>
-  </div>
-  <div class="card" style="max-width:1000px;margin:24px auto 0">
-    <div class="bar"><b>Prompt · Encuentra tu primera tarea para la IA</b><button class="copy" data-target="p-ruta">Copiar prompt</button></div>
-<pre id="p-ruta">Actúa como consultor de procesos para emprendedores. Tengo un negocio de ___.
-
-Ayúdame a elegir UNA tarea de mi negocio para optimizar con IA. Hazme preguntas, una a la vez, sobre las tareas que hago cada semana. Para cada una, evalúa: ¿se repite cada semana? ¿la hago siempre igual? ¿me quita tiempo?
-
-Cuando elijamos una, entrégame:
-1. El proceso paso a paso, tal como lo hago hoy.
-2. Qué datos necesita y dónde están hoy.
-3. Cómo ordenarlos en una planilla (qué columnas).
-4. Qué haría la IA en cada paso y qué debo revisar yo antes de usar el resultado.
-
-Usa un lenguaje simple, sin tecnicismos.</pre>
-  </div>
-</section>
-
-<section id="conceptos">
-  <div class="center-head">
-    <h2>Conceptos <span>clave</span></h2>
-  </div>
-  <div class="grid3">
-    <div class="box"><h3>IA generativa</h3><p>IA que crea contenido nuevo (textos, imágenes, audio o video) a partir de lo que le pides.</p></div>
-    <div class="box"><h3>Prompt</h3><p>Las instrucciones que le escribes a la IA. Mientras más claro y completo, mejor el resultado.</p></div>
-    <div class="box"><h3>Contexto</h3><p>Lo que le cuentas para que entienda tu situación: tu negocio, tu cliente y tu objetivo.</p></div>
-    <div class="box"><h3>Alucinación</h3><p>Cuando la IA inventa un dato y lo presenta como verdadero. Por eso siempre revisas.</p></div>
-    <div class="box"><h3>Modelo</h3><p>El “cerebro” detrás de cada herramienta. Por eso ChatGPT, Gemini y Claude responden distinto.</p></div>
-    <div class="box"><h3>Tokens</h3><p>También llamados créditos. Así se mide cuánto usas la IA; las cuentas gratis tienen un límite.</p></div>
-    <div class="box"><h3>Conector</h3><p>El puente que deja que una app lea o escriba en otra, sin copiar y pegar.</p></div>
-    <div class="box"><h3>Digitalizar</h3><p>Que la información viva en una app, no en una libreta ni en tu cabeza.</p></div>
-    <div class="box"><h3>Sistematizar</h3><p>Definir los pasos de una tarea para hacerla siempre igual y en el mismo orden.</p></div>
   </div>
 </section>
 
